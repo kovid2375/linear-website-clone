@@ -1,0 +1,411 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+@font-face {
+  font-family: "font1";
+  src: url(./Berkeley-Mono-Variable.woff2);
+}
+@font-face {
+  font-family: "font2";
+  src: url(./InterVariable.woff2);
+}
+main {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(8, 9, 10);
+}
+main header {
+  height: 60px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: rgb(10, 10, 11);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(240, 241, 241, 0.67);
+  gap: 40px;
+  font-family: font2;
+  font-size: 12.5px;
+  border-bottom: 0.3px solid rgba(255, 255, 255, 0.279);
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+main header .img1 {
+  position: absolute;
+  margin-right: 65%;
+}
+main header .log {
+  position: absolute;
+  margin-right: -60%;
+  display: flex;
+  gap: 15px;
+}
+main header .log .btn1 {
+  height: 30px;
+  width: 50px;
+  color: white;
+  background-color: rgb(10, 10, 11);
+  border-radius: 10px;
+  border: none;
+  font-family: font2;
+}
+main header .log .btn2 {
+  height: 30px;
+  width: 70px;
+  color: black;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  border: none;
+  font-family: font2;
+  font-weight: 600;
+}
+main .view1 {
+  height: 1000px;
+  width: 100%;
+  padding-top: 60px;
+  background-color: rgb(8, 9, 10);
+  color: white;
+}
+main .view1 .text {
+  margin-top: 6%;
+  margin-left: 15%;
+  padding: 20px;
+}
+main .view1 .text h1 {
+  font-size: 65px;
+  font-family: font2;
+  font-weight: 500;
+}
+main .view1 .text .p1 {
+  padding-top: 18px;
+  font-size: 18px;
+  font-family: font2;
+  font-weight: 400;
+  color: rgba(240, 241, 241, 0.67);
+}
+main .view1 .text .p2 {
+  padding-top: 5px;
+  font-size: 18px;
+  font-family: font2;
+  font-weight: 400;
+  color: rgba(240, 241, 241, 0.67);
+}
+main .view1 .button {
+  padding-top: 25px;
+}
+main .view1 .button .btn3 {
+  height: 45px;
+  width: 120px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: font2;
+  font-weight: 500;
+}
+main .view1 .button .btn4 {
+  height: 30px;
+  width: 300px;
+  color: rgba(240, 241, 241, 0.67);
+  background-color: rgb(10, 10, 11);
+  border-radius: 10px;
+  border: none;
+  font-family: font1;
+}
+main .view1 .img2 {
+  border-radius: 10px;
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+  padding-top: 20px;
+  margin-left: 15%;
+}
+main .view2 {
+  height: 500px;
+  width: 100%;
+  background-color: rgb(8, 9, 10);
+}
+main .view2 .p3 {
+  padding-top: 140px;
+  color: white;
+  font-size: 20px;
+  font-family: font2;
+  font-weight: 500;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+main .view2 .p4 {
+  color: rgba(240, 241, 241, 0.67);
+  font-size: 22px;
+  font-family: font2;
+  font-weight: 400;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+main .view2 .box {
+  padding-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+main .view3 {
+  height: 700px;
+  width: 100%;
+  background-color: rgb(8, 9, 10);
+}
+main .view3 .text2 {
+  padding: 20px;
+  width: 950px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 15%;
+}
+main .view3 .text2 .box5 {
+  height: 200px;
+  width: 750px;
+  font-family: font2;
+  font-size: 35px;
+  font-weight: 100;
+  color: white;
+}
+main .view3 .text2 .box6 {
+  height: 200px;
+  width: 550px;
+  line-height: 20px;
+  font-family: font2;
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.458);
+}
+main .view3 .boxs2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 3%;
+  gap: 30px;
+  margin-top: -3%;
+}
+main .view3 .boxs2 .box7 {
+  background-image: url(./box7.png);
+  background-size: cover;
+  background-position: center;
+  height: 360px;
+  width: 335px;
+  background-color: rgb(18, 18, 19);
+  border-radius: 40px;
+  display: flex;
+  padding-left: 30px;
+  align-items: end;
+  padding-bottom: 30px;
+  font-family: font2;
+  font-size: 18px;
+  font-weight: 300;
+  color: white;
+}
+main .view3 .boxs2 .box8 {
+  background-image: url(./box8.png);
+  background-size: cover;
+  background-position: center;
+  height: 360px;
+  width: 335px;
+  background-color: rgb(18, 18, 19);
+  border-radius: 40px;
+  display: flex;
+  padding-left: 30px;
+  align-items: end;
+  padding-bottom: 30px;
+  font-family: font2;
+  font-size: 18px;
+  font-weight: 300;
+  color: white;
+}
+main .view3 .boxs2 .box9 {
+  background-image: url(./box9.png);
+  background-size: cover;
+  background-position: center;
+  height: 360px;
+  width: 335px;
+  background-color: rgb(18, 18, 19);
+  border-radius: 40px;
+  display: flex;
+  padding-left: 30px;
+  align-items: end;
+  padding-bottom: 30px;
+  font-family: font2;
+  font-size: 18px;
+  font-weight: 300;
+  color: white;
+}
+main .view4 {
+  height: 900px;
+  width: 100%;
+  background: linear-gradient(rgb(19, 20, 21), rgb(8, 9, 10));
+}
+main .view4 .text3 {
+  height: 300px;
+  padding-top: 160px;
+  width: 990px;
+  font-family: font2;
+  margin-left: 20%;
+}
+main .view4 .text3 h5 {
+  font-size: 12px;
+  font-weight: 400;
+  color: rgb(255, 255, 255);
+}
+main .view4 .text3 h1 {
+  font-size: 62px;
+  font-weight: 500;
+  color: white;
+}
+main .view4 .text3 .para {
+  padding-top: 10px;
+  width: 350px;
+  display: flex;
+}
+main .view4 .text3 .para .p5 {
+  color: rgba(255, 255, 255, 0.504);
+  font-weight: 500;
+  padding-top: 20px;
+}
+main .view4 .text3 .btn5 {
+  margin-top: 20px;
+  height: 35px;
+  width: 120px;
+  border-radius: 10px;
+  border: none;
+  background: rgb(50, 50, 55);
+  color: white;
+  border: 2px solid rgba(87, 87, 89, 0.396);
+}
+main .view4 .img3 {
+  margin-top: 100px;
+  border-radius: 10px;
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+  margin-left: 6%;
+}
+main .view5 {
+  height: 580px;
+  width: 100%;
+  background-color: rgb(8, 9, 10);
+  display: flex;
+  font-family: font2;
+}
+main .view5 .left {
+  height: 500px;
+  width: 550px;
+  font-family: font2;
+  border-top: 0.3px solid rgba(255, 255, 255, 0.163);
+  border-bottom: 0.3px solid rgba(255, 255, 255, 0.163);
+  font-weight: 500;
+  color: white;
+  margin-left: 15%;
+  padding: 30px;
+}
+main .view5 .left h1 {
+  font-size: 20px;
+}
+main .view5 .left .p6 {
+  padding-top: 20px;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.507);
+}
+main .view5 .left .p7 {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.507);
+  padding-top: 4px;
+}
+main .view5 .left img {
+  height: 300px;
+  margin-top: 50px;
+}
+main .view5 .right {
+  height: 500px;
+  width: 550px;
+  font-family: font2;
+  font-weight: 500;
+  color: white;
+  border-top: 0.3px solid rgba(255, 255, 255, 0.163);
+  border-left: 0.3px solid rgba(255, 255, 255, 0.163);
+  border-bottom: 0.3px solid rgba(255, 255, 255, 0.163);
+  padding: 30px;
+}
+main .view5 .right h1 {
+  font-size: 20px;
+}
+main .view5 .right .p8 {
+  padding-top: 20px;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.507);
+}
+main .view5 .right .p9 {
+  padding-top: 4px;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.507);
+}
+main .view5 .right img {
+  height: 250px;
+  margin-top: 50px;
+}
+main .view6 {
+  height: 100px;
+  width: 100%;
+  background-color: rgb(8, 9, 10);
+  display: flex;
+  color: white;
+  font-family: font2;
+  gap: 80px;
+  align-items: center;
+}
+main .view6 h1 {
+  font-size: 40px;
+  font-weight: 500;
+  margin-left: 18%;
+}
+main .view6 .btn6 {
+  height: 45px;
+  width: 125px;
+  border-radius: 10px;
+  border: none;
+  background: rgb(50, 50, 55);
+  color: white;
+  border: 2px solid rgba(87, 87, 89, 0.396);
+  font-size: 15px;
+}
+main .view6 .btn7 {
+  height: 45px;
+  width: 125px;
+  border-radius: 10px;
+  border: none;
+  background: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  border: 2px solid rgba(87, 87, 89, 0.396);
+  font-size: 15px;
+}
+main footer {
+  height: 70px;
+  width: 100%;
+  background-color: rgb(10, 10, 11);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(225, 231, 231, 0.948);
+  font-family: font2;
+  font-size: 15px;
+  border-top: 0.3px solid rgba(255, 255, 255, 0.279);
+  box-shadow: 0px -4px 6px rgba(0, 0, 0, 0.1);
+  gap: 130px;
+}/*# sourceMappingURL=style.css.map */
